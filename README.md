@@ -103,7 +103,7 @@
 - Результаты эксперимента не являются окончательной оценкой качества моделей для всех типов водоемов.
 Модели предназначены для предварительного обнаружения признаков цветения по спутниковым данным и не заменяют лабораторные исследования качества воды.
 
-## 9. Источники и литература
+## 9. Источникb
 
 1. Grendaitė D., Petkevičius L. (2024). Identification of Algal Blooms in Lakes in the Baltic States Using Sentinel-2 Data and Artificial Neural Networks. IEEE Access. DOI: [10.1109/ACCESS.2024.3366491](https://doi.org/10.1109/ACCESS.2024.3366491).
 2. [AMFITRITE-Sentinel2-HAB-RDNet](https://huggingface.co/kostaspic/AMFITRITE-Sentinel2-HAB-RDNet).
